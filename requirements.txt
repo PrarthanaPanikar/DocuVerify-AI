@@ -1,0 +1,29 @@
+# CPU-only PyTorch
+# Install these first using:
+# .\.venv\Scripts\python.exe -m pip install torch==2.16.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+
+# Core Web Framework
+fastapi==0.168.3
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+
+# Document & Image Processing
+pymupdf==2.3
+pillow==13.0.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+
+# OCR
+easyocr==1.7.2
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+
+# Gemini VLM
+google-genai==3.12.0
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0

@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Uploaded documents, temporary files & logs
+uploads/
+*.tmp
+*.log
+
+# Large model weights & runtime artifacts
+ml/models/*.pt
+
+# Reference / personal identity document images (never commit PII)
+PAN.png
+tests/fixtures/

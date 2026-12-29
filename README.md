@@ -29,7 +29,6 @@ A privacy-focused document verification REST API built using **FastAPI**, **Easy
 - [Testing](#-testing)
 - [Future Enhancements](#-future-enhancements)
 - [Contributing](#-contributing)
-- [License](#-license)
 - [Author](#-author)
 
 ---
@@ -352,12 +351,6 @@ Contributions are welcome! To contribute:
 1. Fork the repository and create a feature branch (`git checkout -b feature/your-feature`).
 2. Keep changes focused, preserve privacy/security rules, and add synthetic unit tests.
 3. Run `pytest -v` and ensure all tests pass before opening a Pull Request.
-
----
-
-## 📜 License
-
-No `LICENSE` file has been selected or added to this repository yet.
 
 ---
 
